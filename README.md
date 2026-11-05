@@ -22,7 +22,7 @@ Desarrolladora Web y estudiante. Apasionada por el aprendizaje continuo, la reso
 
 ### 🚀 Proyectos Destacados
 
-* 💻 **[Portafolio Personal Web](https://ralenataiguenblat.github.io/MalenaTaiguenblat/):** Mi sitio web personal construido con HTML, CSS y JavaScript alojado en GitHub Pages.
+* 💻 **[Portafolio Personal Web](https://ralenataiguenblat.github.io/RalenaTaiguenblat/):** Mi sitio web personal construido con HTML, CSS y JavaScript alojado en GitHub Pages.
 
 ---
 
